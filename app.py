@@ -92,10 +92,6 @@ def scheduler():
 
         st.success("✅ Weekly Schedule Generated and Saved!")
         st.dataframe(schedule_df)
-
-        # Coverage chart
-        coverage = schedule_df.groupby("Day").size()
-        st.bar_chart(coverage)
     else:
         # Load last saved schedule
         schedule_df = db.get_schedule()

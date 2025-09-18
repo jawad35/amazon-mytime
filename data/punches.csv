@@ -1,8 +1,2 @@
 employee,punch_type,punch_time,timestamp,score,reason
-Alice Johnson,Punch In,2025-09-18 13:00:00,2025-09-18T18:17:43.821789,0.1,On-time Punch In (early by 0 min)
-Alice Johnson,Punch In,2025-09-18 13:30:00,2025-09-18T18:18:05.004198,0.9,Late Punch In by 30 min (scheduled 13:00)
-Alice Johnson,Punch Out,2025-09-18 21:00:00,2025-09-18T18:18:30.967178,0.1,On-time Punch Out
-Alice Johnson,Punch Out,2025-09-18 20:00:00,2025-09-18T18:18:50.600326,0.8,Early Punch Out by 60 min (scheduled 21:00)
-Alice Johnson,Punch In,2025-09-18 09:15:00,2025-09-18T18:19:46.493914,0.1,On-time Punch In (early by 225 min)
-Bob Smith,Punch In,2025-09-18 09:15:00,2025-09-18T18:20:20.678209,0.1,On-time Punch In (early by 225 min)
-Alice Johnson,Punch In,2025-09-18 18:21:00,2025-09-18T18:21:20.204421,0.9,Late Punch In by 321 min (scheduled 13:00)
+
